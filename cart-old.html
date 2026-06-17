@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | Christine Shop</title>
+  <link rel="stylesheet" href="CSS/reset.css" />
+  <link rel="stylesheet" href="CSS/main.css" />
+</head>
+<body class="cart-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Christine Shop</a>
+      <button class="nav-toggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="active">Cart <span class="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <div class="section-title">Your cart</div>
+      <p class="section-subtitle">Review the items in your cart, update quantities, or clear your cart before checkout.</p>
+    </section>
+
+    <section class="section container">
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <strong>Total:</strong>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <div id="cart-action"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Christine Shop © 2026 • Boutique products crafted for style and comfort.</p>
+    </div>
+  </footer>
+
+  <script src="Scripts/main.js"></script>
+</body>
+</html>
